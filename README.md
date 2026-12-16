@@ -1,7 +1,7 @@
 ### Hi there, I'm Bharath S 👋
 
 - 🎓 Pursuing **Master of Computer Applications (MCA)**
-- 💻 **Full Stack MERN Developer** specializing in React, Node.js, Express, MongoDB, Java & MySQL
+- 💻 **Full Stack MERN Developer** specializing in React, Node.js, Express, MongoDB, Html&Css
 - 🇯🇵 Learning Japanese (**JLPT N4**) & targeting bilingual / global software engineering roles
 - 🌐 Check out my live portfolio: **[bharathsportfolio.vercel.app](https://bharathsportfolio.vercel.app/)**
 
